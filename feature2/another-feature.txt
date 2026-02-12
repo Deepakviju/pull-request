@@ -1,1 +1,3 @@
 this file is added in the feature2 branch
+
+another line was added
